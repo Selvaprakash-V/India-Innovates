@@ -1,0 +1,20 @@
+[
+  {
+    "id": "w1",
+    "label": "banana_peel",
+    "category": "biodegradable",
+    "example_image": "data/images/banana_peel.jpg"
+  },
+  {
+    "id": "w2",
+    "label": "plastic_bottle",
+    "category": "recyclable",
+    "example_image": "data/images/plastic_bottle.jpg"
+  },
+  {
+    "id": "w3",
+    "label": "battery",
+    "category": "hazardous",
+    "example_image": "data/images/battery.jpg"
+  }
+]
