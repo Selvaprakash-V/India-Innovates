@@ -1,16 +1,17 @@
-import React from 'react'
+import React, { useState } from 'react'
+import Layout from './components/Layout'
 import Dashboard from './pages/Dashboard'
 import Citizen from './pages/Citizen'
 
 export default function App(){
+  const [view, setView] = useState('dashboard')
   return (
-    <div className="min-h-screen bg-slate-900 text-white">
-      <header className="p-4 border-b border-slate-800">AI Circular Waste Intelligence</header>
-      <main className="p-6">
-        <Dashboard />
-        <hr className="my-6" />
-        <Citizen />
-      </main>
-    </div>
+    <Layout>
+      {view === 'dashboard' && <Dashboard />}
+      {view === 'citizen' && <Citizen />}
+      <div className="fixed bottom-6 right-6">
+        <div className="glass-soft p-3 rounded shadow-lg">Theme: Dark • Preview</div>
+      </div>
+    </Layout>
   )
 }
